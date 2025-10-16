@@ -1,0 +1,3 @@
+-- Initialize VM Manager Database
+-- Databases are already created by environment variables
+-- This file is kept for future initialization scripts
